@@ -10,8 +10,8 @@
   "verdict": "MOVE",
   "food": "HOLD",
   "source": "ZReport_Summary",
-  "ingestedAt": "2026-12-03T14:10:00Z",
+  "ingestedAt": "2026-12-03T14:21:36Z",
   "gmailQuery": "from:pdqreports@pdqpos.com subject:EOD newer_than:1d",
   "sentToManager": false,
-  "timeClock": "EOD mail 12/3 6:19 AM CDT for business date 12/2/2026. Attachment: 12-2-2026 ZReport_Summary Community Pizza.pdf (POS label). Void_Promo and Hourly ignored. No Time Clock / Payroll PDF. Punches not invented. No SSNs or wage rates in git. Net = Subtotal $3,677.34. Labor = Labor Summary Total $1,204.75. laborPct 32.76%. Heavy $175.09 vs 28% target. Verdict MOVE. Food HOLD."
+  "timeClock": "EOD mail 12/3 6:19 AM CDT for business date 12/2/2026. Attachment: 12-2-2026 ZReport_Summary Community Pizza.pdf (POS label). Void_Promo and Hourly ignored. No Time Clock / Payroll / Historical PDF in same mail. Punches not invented. No SSNs or wage rates in git. Net = Subtotal $3,677.34. Labor = Labor Summary Total $1,204.75. laborPct 32.76%. Heavy $175.09 vs 28% target. Verdict MOVE. Food HOLD."
 }
