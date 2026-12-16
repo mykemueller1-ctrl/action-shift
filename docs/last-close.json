@@ -10,7 +10,7 @@
   "verdict": "HOLD",
   "food": "HOLD",
   "source": "ZReport_Summary",
-  "ingestedAt": "2026-12-16T14:10:00Z",
+  "ingestedAt": "2026-12-16T14:14:00Z",
   "gmailQuery": "from:pdqreports@pdqpos.com subject:EOD newer_than:1d",
   "sentToManager": false,
   "timeClock": "EOD mail 12/16 6:23 AM CDT for business date 12/15/2026. Attachment: 12-15-2026 ZReport_Summary Community Pizza.pdf (POS label). Void_Promo and Hourly ignored. No Time Clock / Payroll / Historical PDF in same mail. Punches not invented. No SSNs or wage rates in git. Net = Subtotal $5,968.01. Labor = Labor Summary Total $1,374.36. laborPct 23.03%. Heavy -$296.68 vs 28% target (light). Verdict HOLD. Food HOLD."
