@@ -2,16 +2,16 @@
   "house": "Community Tap",
   "manager": "Kenzy",
   "laborTargetPct": 28,
-  "businessDate": "12/22/2026",
-  "netSales": 6556.11,
-  "laborDollars": 1409.37,
-  "laborPct": 21.50,
-  "heavyDollars": -426.34,
+  "businessDate": "12/23/2026",
+  "netSales": 6520.77,
+  "laborDollars": 1462.51,
+  "laborPct": 22.43,
+  "heavyDollars": -363.31,
   "verdict": "HOLD",
   "food": "HOLD",
   "source": "ZReport_Summary",
-  "ingestedAt": "2026-12-23T14:15:00Z",
+  "ingestedAt": "2026-12-24T14:10:00Z",
   "gmailQuery": "from:pdqreports@pdqpos.com newer_than:1d subject:EOD",
   "sentToManager": false,
-  "timeClock": "EOD mail 12/23 6:25 AM CDT. Business date 12/22/2026. Attachment: 12-22-2026 ZReport_Summary Community Pizza.pdf. Void_Promo ignored. Hourly ignored. No Historical/Payroll/Time Clock PDF in same-day mail. Punches not invented. No SSNs or wage rates in git. Net=Subtotal $6,556.11. Labor=Labor Summary Total $1,409.37. laborPct 21.50%. Light -$426.34 vs 28% target. Verdict HOLD."
+  "timeClock": "EOD mail 12/24 6:04 AM CDT. Business date 12/23/2026. Attachment: 12-23-2026 ZReport_Summary Community Pizza.pdf. Void_Promo ignored. Hourly ignored. No Historical/Payroll/Time Clock PDF in same-day mail. Punches not invented. No SSNs or wage rates in git. Net=Subtotal $6,520.77. Labor=Labor Summary Total $1,462.51. laborPct 22.43%. Light -$363.31 vs 28% target. Verdict HOLD."
 }
